@@ -194,5 +194,80 @@
   "certitude": "choix humain",
   "generateur": "@cf/black-forest-labs/flux-1-schnell",
   "date": "2026-11-30T10:06:07.068904+00:00"
+ },
+ {
+  "id": "img:recit:elevage:awa-4",
+  "type": "recit",
+  "fichier": "recit-elevage-awa-4-v1.webp",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/images/recit-elevage-awa-4-v1.webp",
+  "consigne": "Whiteboard explainer illustration: hand-drawn black marker line art on a pure white background, clean confident outlines, simple friendly cartoon style like an educational explainer video. Only a few flat colors (skin and clothing), no shading, no gradients, no gray, no text, no letters, no frame, no border. Clear composition, everything fully visible, generous white space. Main character Awa: a young Burkinabe woman farmer, about 25 years old, dark brown skin as a flat color, short black hair under a bright yellow headscarf, simple green wrap dress, round friendly face. Scene: Awa outside her small empty poultry house, carrying old dirty straw litter out with a wide shovel into a wheelbarrow, focused.",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-11-30T13:16:49.602041+00:00"
+ },
+ {
+  "id": "dessin:recit:elevage:awa-4",
+  "type": "dessin",
+  "fichier": "recit-elevage-awa-4-v1.json",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/dessins/recit-elevage-awa-4-v1.json",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-11-30T13:16:49.602041+00:00"
+ },
+ {
+  "id": "img:recit:elevage:awa-5",
+  "type": "recit",
+  "fichier": "recit-elevage-awa-5-v1.webp",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/images/recit-elevage-awa-5-v1.webp",
+  "consigne": "Whiteboard explainer illustration: hand-drawn black marker line art on a pure white background, clean confident outlines, simple friendly cartoon style like an educational explainer video. Only a few flat colors (skin and clothing), no shading, no gradients, no gray, no text, no letters, no frame, no border. Clear composition, everything fully visible, generous white space. Main character Awa: a young Burkinabe woman farmer, about 25 years old, dark brown skin as a flat color, short black hair under a bright yellow headscarf, simple green wrap dress, round friendly face. Scene: Awa inside her small empty poultry house, scrubbing the wall with a big brush, a bucket of water at her feet, door wide open, sunlight.",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-11-30T13:16:49.602041+00:00"
+ },
+ {
+  "id": "dessin:recit:elevage:awa-5",
+  "type": "dessin",
+  "fichier": "recit-elevage-awa-5-v1.json",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/dessins/recit-elevage-awa-5-v1.json",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-11-30T13:16:49.602041+00:00"
+ },
+ {
+  "id": "img:recit:elevage:awa-6",
+  "type": "recit",
+  "fichier": "recit-elevage-awa-6-v1.webp",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/images/recit-elevage-awa-6-v1.webp",
+  "consigne": "Whiteboard explainer illustration: hand-drawn black marker line art on a pure white background, clean confident outlines, simple friendly cartoon style like an educational explainer video. Only a few flat colors (skin and clothing), no shading, no gradients, no gray, no text, no letters, no frame, no border. Clear composition, everything fully visible, generous white space. Main character Awa: a young Burkinabe woman farmer, about 25 years old, dark brown skin as a flat color, short black hair under a bright yellow headscarf, simple green wrap dress, round friendly face. Scene: Awa smiling, gently placing small yellow chicks on a thick bed of fresh white wood shavings in a clean poultry house.",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-11-30T13:16:49.602041+00:00"
+ },
+ {
+  "id": "dessin:recit:elevage:awa-6",
+  "type": "dessin",
+  "fichier": "recit-elevage-awa-6-v1.json",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/dessins/recit-elevage-awa-6-v1.json",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-11-30T13:16:49.602041+00:00"
  }
 ]
