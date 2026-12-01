@@ -669,5 +669,55 @@
   "certitude": "choix automatique",
   "generateur": "@cf/black-forest-labs/flux-1-schnell",
   "date": "2026-12-01T20:22:31.605379+00:00"
+ },
+ {
+  "id": "img:recit:elevage:poulets-chaleur",
+  "type": "recit",
+  "fichier": "recit-elevage-poulets-chaleur-v1.webp",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/images/recit-elevage-poulets-chaleur-v1.webp",
+  "consigne": "Whiteboard explainer illustration: hand-drawn black marker line art on a pure white background, clean confident outlines, simple friendly cartoon style like an educational explainer video. Only a few flat colors (skin and clothing), no shading, no gradients, no gray, no text, no letters, no frame, no border. Clear composition, everything fully visible, generous white space.  Scene: White broiler chickens lying on wood shavings with beaks wide open, panting, wings held away from their bodies, inside a hot poultry house with a sun shining on the tin roof.",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T22:43:51.144489+00:00"
+ },
+ {
+  "id": "dessin:recit:elevage:poulets-chaleur",
+  "type": "dessin",
+  "fichier": "recit-elevage-poulets-chaleur-v1.json",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/dessins/recit-elevage-poulets-chaleur-v1.json",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T22:43:51.144489+00:00"
+ },
+ {
+  "id": "img:recit:elevage:poulets-frais",
+  "type": "recit",
+  "fichier": "recit-elevage-poulets-frais-v1.webp",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/images/recit-elevage-poulets-frais-v1.webp",
+  "consigne": "Whiteboard explainer illustration: hand-drawn black marker line art on a pure white background, clean confident outlines, simple friendly cartoon style like an educational explainer video. Only a few flat colors (skin and clothing), no shading, no gradients, no gray, no text, no letters, no frame, no border. Clear composition, everything fully visible, generous white space.  Scene: In the center with lots of white space around: three calm white broiler chickens with bright red combs, yellow beaks and yellow feet, drinking from a blue round water drinker in the shade of a small green tree. Nothing touches the edges.",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T22:43:51.144489+00:00"
+ },
+ {
+  "id": "dessin:recit:elevage:poulets-frais",
+  "type": "dessin",
+  "fichier": "recit-elevage-poulets-frais-v1.json",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/dessins/recit-elevage-poulets-frais-v1.json",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T22:43:51.144489+00:00"
  }
 ]
