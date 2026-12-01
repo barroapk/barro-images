@@ -419,5 +419,80 @@
   "certitude": "choix automatique",
   "generateur": "@cf/black-forest-labs/flux-1-schnell",
   "date": "2026-12-01T00:18:41.369133+00:00"
+ },
+ {
+  "id": "img:recit:elevage:atelier-abreuvoir-1",
+  "type": "recit",
+  "fichier": "recit-elevage-atelier-abreuvoir-1-v1.webp",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/images/recit-elevage-atelier-abreuvoir-1-v1.webp",
+  "consigne": "Whiteboard explainer illustration: hand-drawn black marker line art on a pure white background, clean confident outlines, simple friendly cartoon style like an educational explainer video. Only a few flat colors (skin and clothing), no shading, no gradients, no gray, no text, no letters, no frame, no border. Clear composition, everything fully visible, generous white space.  Scene: Two objects side by side in the center with lots of white space around: a clean yellow plastic jerrycan with a red screw cap, and a deep blue round plate. Nothing touches the edges.",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T13:08:27.911750+00:00"
+ },
+ {
+  "id": "dessin:recit:elevage:atelier-abreuvoir-1",
+  "type": "dessin",
+  "fichier": "recit-elevage-atelier-abreuvoir-1-v1.json",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/dessins/recit-elevage-atelier-abreuvoir-1-v1.json",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T13:08:27.911750+00:00"
+ },
+ {
+  "id": "img:recit:elevage:atelier-abreuvoir-2",
+  "type": "recit",
+  "fichier": "recit-elevage-atelier-abreuvoir-2-v1.webp",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/images/recit-elevage-atelier-abreuvoir-2-v1.webp",
+  "consigne": "Whiteboard explainer illustration: hand-drawn black marker line art on a pure white background, clean confident outlines, simple friendly cartoon style like an educational explainer video. Only a few flat colors (skin and clothing), no shading, no gradients, no gray, no text, no letters, no frame, no border. Clear composition, everything fully visible, generous white space.  Scene: In the center with lots of white space around: a yellow plastic jerrycan, and a hand with dark brown skin making one small hole with a nail in its side, near the bottom. Nothing touches the edges.",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T13:08:27.911750+00:00"
+ },
+ {
+  "id": "dessin:recit:elevage:atelier-abreuvoir-2",
+  "type": "dessin",
+  "fichier": "recit-elevage-atelier-abreuvoir-2-v1.json",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/dessins/recit-elevage-atelier-abreuvoir-2-v1.json",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T13:08:27.911750+00:00"
+ },
+ {
+  "id": "img:recit:elevage:atelier-abreuvoir-3",
+  "type": "recit",
+  "fichier": "recit-elevage-atelier-abreuvoir-3-v1.webp",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/images/recit-elevage-atelier-abreuvoir-3-v1.webp",
+  "consigne": "Whiteboard explainer illustration: hand-drawn black marker line art on a pure white background, clean confident outlines, simple friendly cartoon style like an educational explainer video. Only a few flat colors (skin and clothing), no shading, no gradients, no gray, no text, no letters, no frame, no border. Clear composition, everything fully visible, generous white space.  Scene: In the center with lots of white space around: a closed yellow plastic jerrycan standing upright in a deep blue round plate filled with water, three small yellow chicks drinking from the plate. Nothing touches the edges.",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T13:08:27.911750+00:00"
+ },
+ {
+  "id": "dessin:recit:elevage:atelier-abreuvoir-3",
+  "type": "dessin",
+  "fichier": "recit-elevage-atelier-abreuvoir-3-v1.json",
+  "url": "https://cdn.jsdelivr.net/gh/barroapk/barro-images@main/dessins/recit-elevage-atelier-abreuvoir-3-v1.json",
+  "version": 1,
+  "actif": true,
+  "juge": "usine (règles mesurées)",
+  "certitude": "choix automatique",
+  "generateur": "@cf/black-forest-labs/flux-1-schnell",
+  "date": "2026-12-01T13:08:27.911750+00:00"
  }
 ]
